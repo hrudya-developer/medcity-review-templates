@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Share Your Medcity Experience</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <div class="card">
+
+    <!-- STEP 1: FORM -->
+    <section id="step-form" class="step">
+      <h1>Tell Us About Your Experience</h1>
+      <p class="sub">Your feedback helps us improve — and helps future students find us. Takes 30 seconds.</p>
+
+      <label>Your Name</label>
+      <input type="text" id="f-name" placeholder="e.g., Arun Kumar">
+
+      <div class="row2">
+        <div>
+          <label>Course</label>
+          <select id="f-course"></select>
+        </div>
+        <div>
+          <label>Branch</label>
+          <select id="f-branch"></select>
+        </div>
+      </div>
+
+      <label>Mode of Study</label>
+      <div class="radio-row" id="f-mode">
+        <label><input type="radio" name="mode" value="Online" checked> Online</label>
+        <label><input type="radio" name="mode" value="Offline"> Offline</label>
+      </div>
+
+      <label>Your Rating</label>
+      <div class="stars" id="f-stars">
+        <span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span>
+      </div>
+
+      <label>Your Experience</label>
+      <textarea id="f-experience" rows="4" placeholder="What did you like? What did you learn? How has it helped you?"></textarea>
+
+      <button id="btn-generate" class="btn btn-primary">
+        <span class="btn-text">Continue</span>
+        <span class="spinner" hidden></span>
+      </button>
+      <p class="error" id="form-error" hidden></p>
+    </section>
+
+    <!-- STEP 2: REVIEW -->
+    <section id="step-review" class="step" hidden>
+      <h1>Here's What We Heard</h1>
+      <p class="sub" id="review-meta"></p>
+
+      <label>Pick a version or edit below:</label>
+      <div id="review-options" class="review-options"></div>
+
+      <label>Edit your review:</label>
+      <textarea id="r-edit" rows="4"></textarea>
+      <p class="char-count"><span id="char-count">0</span> characters</p>
+
+      <button id="btn-copy" class="btn btn-secondary">📋 Copy Review</button>
+      <button id="btn-gbp" class="btn btn-primary" hidden>Post to Google Reviews</button>
+      <button id="btn-team" class="btn btn-team" hidden>Send Feedback to Our Team</button>
+      <button id="btn-back" class="btn btn-link">← Back</button>
+
+      <p class="hint hint-amber" id="hint-copy-first" hidden>👆 Copy your review first, then we'll take you to Google to paste it.</p>
+      <p class="hint hint-blue" id="hint-team" hidden>✓ Our team will review your feedback and get back to you soon. Thank you!</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
